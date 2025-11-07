@@ -1,4 +1,4 @@
-namespace my_template.Models;
+namespace MyTemplate.Models;
 
 public class ErrorViewModel
 {
