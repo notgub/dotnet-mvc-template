@@ -1,20 +1,20 @@
-// using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
-// namespace MyTemplate.Controllers
-// {
-//     [Authorize] // This protects the entire controller
-//     public class SecureController : Controller
-//     {
-//         public IActionResult Index()
-//         {
-//             var username = User.Identity.Name;
-//             return View();
-//         }
+namespace MyTemplate.Controllers
+{
+    [Authorize]
+    public class SecureController : Controller
+    {
+        public IActionResult Index()
+        {
+            return View();
+        }
 
-//         [AllowAnonymous] // This allows anonymous access to specific action
-//         public IActionResult Public()
-//         {
-//             return View();
-//         }
-//     }
-// }
+        [AllowAnonymous]
+        public IActionResult Public()
+        {
+            return View();
+        }
+    }
+}
